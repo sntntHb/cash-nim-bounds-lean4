@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Cash Nim: Sharp Universal Minimax Bounds and Exact Infinite Families in Lean 4"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/cash-nim-bounds-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
