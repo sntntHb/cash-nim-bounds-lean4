@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4809](https://img.shields.io/badge/unsolved--science-PR_%234809-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4809)
 [![Verify Lean 4](https://github.com/sntntHb/cash-nim-bounds-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/cash-nim-bounds-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076091.svg)](https://doi.org/10.5281/zenodo.25076091)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles resolution of universal sharp minimax bounds (for all pile counts $k$ and coin totals $n$) and three exact infinite-family solutions for **Problem 10 (Cash Nim, M. Albert and R. J. Nowakowski)** from Erik D. Demaine, Rudolf Fleischer, Aviezri S. Fraenkel, and Richard J. Nowakowski, *Appendix B: Open problems at the 2002 Dagstuhl Seminar on Algorithmic Combinatorial Game Theory*, *Theoretical Computer Science*, Vol. 313, Issue 3, 2004, pp. 539–543 (`FORM-20794`).
 
